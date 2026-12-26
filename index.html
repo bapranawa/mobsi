@@ -64,6 +64,30 @@
   }
   .btn-libur .icon { font-size: 24px; }
 
+  /* Tombol Pengaturan Hari Libur (di atas) */
+  .btn-setting {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 14px 10px;
+    border-radius: 14px;
+    background: #EAF1FB;
+    border: 1.5px solid #BBD3F5;
+    color: #1A2A4A;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.08s ease, filter 0.15s ease;
+  }
+  .btn-setting:active { transform: scale(0.97); filter: brightness(0.95); }
+  .btn-setting .icon { font-size: 20px; line-height: 1; }
+
   /* Prioritas ukuran tombol berdasarkan jam */
   .btn-big.prioritas {
     padding: 44px 10px;
@@ -150,6 +174,13 @@
     <!-- Judul, Subjudul, Label, dan Kotak Input dihilangkan -->
     <!-- Device ID disembunyikan (hidden) agar tetap terbaca oleh sistem -->
     <input type="hidden" name="devid" id="devid" value="39a3e79c58ac8377" />
+
+    <!-- TOMBOL PENGATURAN HARI LIBUR (di atas) -->
+    <a class="btn-setting" id="btnHariLibur" target="_blank" rel="noopener"
+       href="https://script.google.com/macros/s/AKfycbzqzDjgF9m_VUX6KxOkMD81BRB3t4WCYQkWbP9ArDS9rx5InFaaDrv0YqIm7eeUKius/exec">
+      <span class="icon">&#128197;</span>
+      Pengaturan Hari Libur
+    </a>
 
     <div class="btn-row">
       <button type="button" class="btn-big btn-masuk" id="btnMasuk">
